@@ -41,7 +41,7 @@ This repository contains the completed, restarted-kernel Jupyter Notebook (`2024
 
 ---
 
-## Assessment Rubric Alignment (12 Marks)
+## Assessment Rubric Alignment 
 
 - **Forward Transform & DC-Term Verification (3 Marks):** `float64` input enforcement and `F[0, 0]` matching `img.sum()` and `img.mean()` on both real images
 - **Spectrum Display — Magnitude, Phase, Log Scale, Shift (3 Marks):** Magnitude and phase ranges reported; all spectrum displays use `log1p` after `fftshift` with no raw or unshifted plots
