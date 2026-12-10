@@ -3,7 +3,6 @@
 - **Student ID:** `2024-SE-37`
 - **Notebook:** `2024-SE-37-LAB05.ipynb`
 - **Course:** Digital Image Processing (5th Semester, B.S. Software Engineering)
-- **Rules & Rubric Covered:** `R1–R6` & Assessment Rubric (`12 / 12` Marks)
 
 ---
 
